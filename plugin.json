@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "leadline",
+  "version": "1.0.0",
+  "description": "Leadline ATS tools and playbooks for positions, candidates, workflows, and messaging.",
+  "author": {
+    "name": "Leadline",
+    "url": "https://leadline.io"
+  },
+  "homepage": "https://leadline.io",
+  "repository": "https://github.com/leadline-inc/leadline-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ats",
+    "recruiting",
+    "mcp",
+    "agent-skills"
+  ]
+}
