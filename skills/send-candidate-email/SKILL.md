@@ -41,7 +41,7 @@ Require `positionId` (same position for everyone on this call):
 | `{{Position Name}}` | Position title (linked when the position is published) |
 | `{{Position Link}}` | Same as `{{Position Name}}` |
 | `{{Position Url}}` | Job URL. `{{Position URL}}` matches too |
-| `{{Position Type}}` | Full Time or Part Time |
+| `{{Position Type}}` | Position type label (Full-time, Third-Party Contract, …) or the stored custom text |
 | `{{Job Type}}` | Same as `{{Position Type}}` |
 | `{{Position Location}}` | Location, or Remote |
 | `{{Position Salary Information}}` | Salary text, or blank when unset |

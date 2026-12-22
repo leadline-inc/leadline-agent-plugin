@@ -17,6 +17,8 @@ Optional: `tags`, `company`, `availabilityStatus`, `isFavorite`, `links`, `color
 
 Named tags: load skill `candidate-tags`. `tags` are numeric ids from `listCandidateTags` or `createCandidateTag`, never labels.
 
+Named links: load skill `candidate-links`.
+
 Resume content from attachments should inform the profile. Do not duplicate large resume blocks in chat.
 
 Chat uploads that should live on the profile: load skill `candidate-files` and call `attachCandidateFiles` after create, with only that person's upload ids.

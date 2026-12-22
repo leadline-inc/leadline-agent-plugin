@@ -51,7 +51,7 @@ Require `positionId`:
 | `{{Position Name}}` | Position title (linked when published) |
 | `{{Position Link}}` | Same as `{{Position Name}}` |
 | `{{Position Url}}` | Job URL |
-| `{{Position Type}}` / `{{Job Type}}` | Full Time or Part Time |
+| `{{Position Type}}` / `{{Job Type}}` | Position type label, or the stored custom text |
 | `{{Position Location}}` | Location, or Remote |
 | `{{Position Salary Information}}` | Salary text, or blank when unset |
 | `{{Brand Name}}` | Candidate-facing brand on that position |
